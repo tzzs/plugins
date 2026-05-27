@@ -1,0 +1,462 @@
+{
+  "name": "openai-plugins",
+  "owner": {
+    "name": "OpenAI",
+    "url": "https://github.com/openai/plugins"
+  },
+  "plugins": [
+    {
+      "name": "build-ios-apps",
+      "source": "./plugins/build-ios-apps",
+      "description": "Build iOS apps with workflows for App Intents, SwiftUI UI work, refactors, performance profiling, leak investigation, and simulator debugging.",
+      "version": "0.1.0",
+      "category": "Coding",
+      "keywords": [
+        "ios",
+        "swift",
+        "swiftui",
+        "app-intents",
+        "shortcuts",
+        "siri",
+        "spotlight",
+        "xcode",
+        "performance",
+        "debugging"
+      ],
+      "author": {
+        "name": "OpenAI",
+        "email": "support@openai.com",
+        "url": "https://openai.com/"
+      }
+    },
+    {
+      "name": "build-macos-apps",
+      "source": "./plugins/build-macos-apps",
+      "description": "Build, run, test, debug, instrument, and implement local macOS apps using Xcode, SwiftUI, AppKit interop, unified logging, and shell-first desktop workflows.",
+      "version": "0.1.2",
+      "category": "Coding",
+      "keywords": [
+        "macos",
+        "swift",
+        "swiftui",
+        "appkit",
+        "xcode",
+        "swiftpm",
+        "debugging",
+        "codesign",
+        "logging",
+        "telemetry",
+        "oslog"
+      ],
+      "author": {
+        "name": "OpenAI",
+        "email": "support@openai.com",
+        "url": "https://openai.com/"
+      }
+    },
+    {
+      "name": "build-web-apps",
+      "source": "./plugins/build-web-apps",
+      "description": "Build web apps with frontend asset design, browser testing, UI components, payments, and database guidance.",
+      "version": "0.1.0",
+      "category": "Coding",
+      "keywords": [
+        "build-web-apps",
+        "build",
+        "product-apps",
+        "frontend",
+        "image-generation",
+        "browser-testing",
+        "frontend-debugging",
+        "stripe",
+        "supabase",
+        "shadcn",
+        "full-stack",
+        "frontend-qa"
+      ],
+      "author": {
+        "name": "OpenAI",
+        "email": "support@openai.com",
+        "url": "https://openai.com/"
+      }
+    },
+    {
+      "name": "circleci",
+      "source": "./plugins/circleci",
+      "description": "Build, test, and deploy any application",
+      "version": "1.0.0",
+      "category": "Coding",
+      "keywords": [
+        "circleci",
+        "ci/cd",
+        "ci"
+      ],
+      "author": {
+        "name": "CircleCI",
+        "url": "https://circleci.com"
+      }
+    },
+    {
+      "name": "cloudflare",
+      "source": "./plugins/cloudflare",
+      "description": "Cloudflare platform plugin with curated skills for Workers, Wrangler, and Agents SDK plus the official Cloudflare API MCP server.",
+      "version": "0.1.0",
+      "category": "Coding",
+      "keywords": [
+        "cloudflare",
+        "workflow",
+        "deployment",
+        "edge-functions",
+        "edge",
+        "analytics",
+        "wrangler",
+        "agents-sdk",
+        "serverless",
+        "ai-gateway"
+      ],
+      "author": {
+        "name": "Cloudflare",
+        "url": "https://workers.cloudflare.com/"
+      }
+    },
+    {
+      "name": "coderabbit",
+      "source": "./plugins/coderabbit",
+      "description": "AI-powered code review in Codex, powered by CodeRabbit.",
+      "version": "1.1.1",
+      "category": "Coding",
+      "keywords": [
+        "code-review",
+        "ai",
+        "coderabbit",
+        "codex"
+      ],
+      "author": {
+        "name": "CodeRabbit AI",
+        "email": "support@coderabbit.ai",
+        "url": "https://coderabbit.ai"
+      }
+    },
+    {
+      "name": "codex-security",
+      "source": "./plugins/codex-security",
+      "description": "Codex Security workflows for security scans, analysis, and investigation.",
+      "version": "0.1.0",
+      "category": "Engineering",
+      "keywords": [
+        "security",
+        "code-review",
+        "diff-review",
+        "appsec",
+        "threat-modeling"
+      ],
+      "author": {
+        "name": "OpenAI"
+      }
+    },
+    {
+      "name": "expo",
+      "source": "./plugins/expo",
+      "description": "Official Expo skills for building, deploying, upgrading, and debugging Expo and React Native apps.",
+      "version": "1.0.0",
+      "category": "Coding",
+      "keywords": [
+        "expo",
+        "react-native",
+        "expo-router",
+        "codex-run-actions",
+        "eas",
+        "mobile",
+        "ios",
+        "android",
+        "deployment",
+        "upgrades",
+        "native-modules"
+      ],
+      "author": {
+        "name": "Expo Team",
+        "email": "support@expo.dev",
+        "url": "https://expo.dev"
+      }
+    },
+    {
+      "name": "game-studio",
+      "source": "./plugins/game-studio",
+      "description": "Design, prototype, and ship browser games with guided 2D and 3D workflows, asset pipelines, and playtesting support.",
+      "version": "0.1.0",
+      "category": "Coding",
+      "keywords": [
+        "games",
+        "phaser",
+        "threejs",
+        "react-three-fiber",
+        "gltf",
+        "rapier",
+        "webgl",
+        "sprites",
+        "playtest"
+      ],
+      "author": {
+        "name": "OpenAI",
+        "email": "support@openai.com",
+        "url": "https://openai.com/"
+      }
+    },
+    {
+      "name": "hyperframes",
+      "source": "./plugins/hyperframes",
+      "description": "Write HTML, render video. Compositions, GSAP animations, captions, voiceovers, audio-reactive visuals, and website-to-video capture for HyperFrames.",
+      "version": "0.1.0",
+      "category": "Design",
+      "keywords": [
+        "hyperframes",
+        "video",
+        "html",
+        "gsap",
+        "animation",
+        "composition",
+        "rendering",
+        "captions",
+        "tts",
+        "audio-reactive"
+      ],
+      "author": {
+        "name": "HeyGen",
+        "email": "hyperframes@heygen.com",
+        "url": "https://hyperframes.heygen.com"
+      }
+    },
+    {
+      "name": "life-science-research",
+      "source": "./plugins/life-science-research",
+      "description": "General life-sciences research workflows with query routing, evidence synthesis, and optional parallel subagent analysis across genetics, omics, biology, chemistry, structure, clinical evidence, and public dataset discovery.",
+      "version": "1.0.0",
+      "category": "Research",
+      "keywords": [
+        "life-science",
+        "research",
+        "bioinformatics",
+        "human-genetics",
+        "functional-genomics",
+        "transcriptomics",
+        "proteomics",
+        "metabolomics",
+        "clinical-research",
+        "drug-discovery",
+        "skill-routing",
+        "evidence-synthesis",
+        "parallel-analysis",
+        "gwas",
+        "variant-interpretation",
+        "pathway-biology",
+        "protein-structure"
+      ],
+      "author": {
+        "name": "OpenAI"
+      }
+    },
+    {
+      "name": "plugin-eval",
+      "source": "./plugins/plugin-eval",
+      "description": "Evaluate Codex skills and plugins from chat with a beginner-friendly start command, local-first reports, token budget explanations, and guided benchmarking.",
+      "version": "0.1.0",
+      "category": "Coding",
+      "keywords": [
+        "codex",
+        "plugin",
+        "skill",
+        "evaluation",
+        "quality",
+        "budget"
+      ],
+      "author": {
+        "name": "OpenAI Codex",
+        "email": "support@openai.com",
+        "url": "https://openai.com/"
+      }
+    },
+    {
+      "name": "remotion",
+      "source": "./plugins/remotion",
+      "description": "Remotion video creation skills — best practices, animations, audio, captions, 3D, and more for building programmatic videos with React.",
+      "version": "1.0.0",
+      "category": "Design",
+      "keywords": [
+        "remotion",
+        "video",
+        "react",
+        "animation",
+        "composition",
+        "rendering",
+        "ffmpeg",
+        "captions",
+        "audio"
+      ],
+      "author": {
+        "name": "Remotion",
+        "email": "hi@remotion.dev",
+        "url": "https://remotion.dev"
+      }
+    },
+    {
+      "name": "render",
+      "source": "./plugins/render",
+      "description": "Skills for deploying, debugging, monitoring, and migrating apps on Render.",
+      "version": "0.1.0",
+      "category": "Coding",
+      "keywords": [
+        "render",
+        "deploy",
+        "cloud",
+        "blueprint",
+        "monitoring",
+        "debugging"
+      ],
+      "author": {
+        "name": "Render",
+        "email": "support@render.com",
+        "url": "https://render.com"
+      }
+    },
+    {
+      "name": "sentry",
+      "source": "./plugins/sentry",
+      "description": "Inspect recent issues and events in Sentry from Codex.",
+      "version": "0.1.0",
+      "category": "Productivity",
+      "keywords": [
+        "sentry",
+        "observability",
+        "triage"
+      ],
+      "author": {
+        "name": "OpenAI",
+        "email": "support@openai.com",
+        "url": "https://openai.com/"
+      }
+    },
+    {
+      "name": "superpowers",
+      "source": "./plugins/superpowers",
+      "description": "An agentic skills framework & software development methodology that works: planning, TDD, debugging, and collaboration workflows.",
+      "version": "5.1.0",
+      "category": "Coding",
+      "keywords": [
+        "brainstorming",
+        "subagent-driven-development",
+        "skills",
+        "planning",
+        "tdd",
+        "debugging",
+        "code-review",
+        "workflow"
+      ],
+      "author": {
+        "name": "Jesse Vincent",
+        "email": "jesse@fsck.com",
+        "url": "https://github.com/obra"
+      }
+    },
+    {
+      "name": "temporal",
+      "source": "./plugins/temporal",
+      "description": "Comprehensive skill for the entire Temporal lifecycle — developing applications, using the Temporal CLI, running and managing Temporal Server, and working with Temporal Cloud.",
+      "version": "0.2.0",
+      "category": "Coding",
+      "keywords": [
+        "temporal",
+        "workflow",
+        "durable-execution",
+        "python",
+        "typescript",
+        "go",
+        "java",
+        "microservices",
+        "distributed-systems"
+      ],
+      "author": {
+        "name": "Temporal",
+        "url": "https://temporal.io/"
+      }
+    },
+    {
+      "name": "test-android-apps",
+      "source": "./plugins/test-android-apps",
+      "description": "Test Android apps with emulator workflows for reproduction, screenshots, UI inspection, log capture, and performance profiling.",
+      "version": "0.1.0",
+      "category": "Coding",
+      "keywords": [
+        "android",
+        "adb",
+        "emulator",
+        "qa",
+        "logcat",
+        "uiautomator",
+        "performance",
+        "simpleperf",
+        "perfetto",
+        "memory",
+        "leaks",
+        "heap"
+      ],
+      "author": {
+        "name": "OpenAI",
+        "email": "support@openai.com",
+        "url": "https://openai.com/"
+      }
+    },
+    {
+      "name": "twilio-developer-kit",
+      "source": "./plugins/twilio-developer-kit",
+      "description": "Twilio Skills provide procedural knowledge for AI coding agents — which APIs to use, in what order, and what to avoid. Covers Messaging, Voice, Verify, SendGrid, and 30+ products.",
+      "version": "0.2.0",
+      "category": "APIs",
+      "keywords": [
+        "twilio",
+        "sms",
+        "voice",
+        "whatsapp",
+        "rcs",
+        "messaging",
+        "verify",
+        "sendgrid",
+        "email",
+        "compliance",
+        "conversation-relay",
+        "conversation-memory",
+        "conversation-intelligence",
+        "conversation-orchestrator",
+        "agent-connect",
+        "enterprise-knowledge",
+        "apple-messages-for-business",
+        "api"
+      ],
+      "author": {
+        "name": "Twilio",
+        "url": "https://www.twilio.com"
+      }
+    },
+    {
+      "name": "zotero",
+      "source": "./plugins/zotero",
+      "description": "Work with Zotero from Codex: search your library, export BibTeX, insert citations, and import references through the Zotero desktop app.",
+      "version": "0.1.0",
+      "category": "Research",
+      "keywords": [
+        "zotero",
+        "citations",
+        "bibliography",
+        "bibtex",
+        "references",
+        "research",
+        "papers",
+        "latex"
+      ],
+      "author": {
+        "name": "OpenAI",
+        "email": "support@openai.com",
+        "url": "https://openai.com/"
+      }
+    }
+  ]
+}

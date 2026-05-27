@@ -1,0 +1,26 @@
+{
+  "name": "build-web-apps",
+  "version": "0.1.0",
+  "description": "Build web apps with frontend asset design, browser testing, UI components, payments, and database guidance.",
+  "author": {
+    "name": "OpenAI",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://openai.com/",
+  "license": "MIT",
+  "keywords": [
+    "build-web-apps",
+    "build",
+    "product-apps",
+    "frontend",
+    "image-generation",
+    "browser-testing",
+    "frontend-debugging",
+    "stripe",
+    "supabase",
+    "shadcn",
+    "full-stack",
+    "frontend-qa"
+  ]
+}

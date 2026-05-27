@@ -1,0 +1,16 @@
+{
+  "name": "circleci",
+  "version": "1.0.0",
+  "description": "Build, test, and deploy any application",
+  "author": {
+    "name": "CircleCI",
+    "url": "https://circleci.com"
+  },
+  "homepage": "https://circleci.com",
+  "license": "MIT",
+  "keywords": [
+    "circleci",
+    "ci/cd",
+    "ci"
+  ]
+}
