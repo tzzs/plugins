@@ -1,0 +1,17 @@
+{
+  "name": "codex-security",
+  "version": "0.1.0",
+  "description": "Codex Security workflows for security scans, analysis, and investigation.",
+  "author": {
+    "name": "OpenAI"
+  },
+  "homepage": "https://openai.com/index/codex-security-now-in-research-preview/",
+  "license": "Proprietary",
+  "keywords": [
+    "security",
+    "code-review",
+    "diff-review",
+    "appsec",
+    "threat-modeling"
+  ]
+}
